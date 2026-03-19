@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Inner Circle</title>
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+
+<div class="app">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <div class="logo-block">
+      <img src="assets/logo.jpg" class="logo" />
+      <h1>Inner Circle</h1>
+    </div>
+
+    <h3>Как ты себя ощущаешь?</h3>
+    <div id="avatarChoices" class="choices"></div>
+
+    <h3>Как это выглядит внутри?</h3>
+    <div id="symbolChoices" class="choices"></div>
+
+    <textarea id="phrase" placeholder="Например: тихо штормит внутри..."></textarea>
+
+    <select id="vibe">
+      <option value="quiet">Тихий</option>
+      <option value="heavy">Тяжёлый</option>
+      <option value="hopeful">С надеждой</option>
+    </select>
+
+    <button id="publishBtn">Опубликовать</button>
+
+  </aside>
+
+  <!-- MAIN -->
+  <main>
+
+    <h2>Моя карточка</h2>
+    <div id="myCard"></div>
+
+    <h2>Эхо</h2>
+    <div id="echo"></div>
+
+    <h2>Лента</h2>
+    <div id="feed"></div>
+
+  </main>
+
+  <!-- ADS -->
+  <aside class="ads">
+    <div class="ad-banner">
+      <span>Место для вашей рекламы</span>
+    </div>
+  </aside>
+
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
